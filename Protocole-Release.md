@@ -1,13 +1,11 @@
-# Protocole Release
-
 Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _Protocole Release_ avant de mettre en ligne une nouvelle version de Nadine :
 
-## Phase 001 — Supprimer
+# Phase 001 — Supprimer
 - [ ] Supprimer les _console.log()_ de _nadine.js_.
 - [ ] Désactiver le _MadManagerMode™_ en passant _$MadManagerMode_ en _false_ dans le fichier _./core/fonctions.php_
 - [ ] Supprimer le _nadine__journal.log_
 
-## Phase 002 — Tester
+# Phase 002 — Tester
 - [ ] Supprimer la base de données
 - [ ] Tester le TurboTuto™ 2.0
 - [ ] Créer un profil
@@ -37,11 +35,11 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Tester le changement de statut d'un _Projet_
 - [ ] Tester la suppression d'un _Projet_
 
-## Phase 003 — Laisser une trace
+# Phase 003 — Laisser une trace
 - [ ] Vérifier le numéro de version du _./assets/csv/journal.csv_
 - [ ] Vérifier la date du _./assets/csv/journal.csv_
 - [ ] Vérifier l'orthographe du message du _./assets/csv/journal.csv_
 
-## Phase 004 — Publier
+# Phase 004 — Publier
 - [ ] Merger _Nalpha_ dans _Main_ en veillant à _Squash and Merge_
 - [ ] Poster le patch Note dans le _NadineClub_
