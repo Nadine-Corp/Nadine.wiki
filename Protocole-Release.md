@@ -34,6 +34,9 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Tester la suppression d'une _Facture_
 - [ ] Tester le changement de statut d'un _Projet_
 - [ ] Tester la suppression d'un _Projet_
+- [ ] Tester la modification du _Profil_
+- [ ] Tester l'ajout d'une nouveau _Devis_ avec le nouveau _Profil_
+- [ ] Tester l'ajout d'une nouvelle _Facture_ avec le nouveau _Profil_
 
 # Phase 003 — Laisser une trace
 - [ ] Vérifier le numéro de version du _./assets/csv/journal.csv_
