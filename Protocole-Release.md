@@ -52,4 +52,4 @@
 
 # Phase 004 — Publier
 - [ ] Merger _Nalpha_ dans _Main_ en veillant à _Squash and Merge_
-- [ ] Poster le patch Note dans le _NadineClub_
+- [ ] Poster le patch Note dans le [NadineClub©](https://discord.com/invite/Fg2m8gvdWR)
