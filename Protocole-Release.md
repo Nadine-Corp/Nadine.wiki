@@ -20,8 +20,8 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Tester la modification d'un _Contact_ de type _Diffuseur_ et _Particulier_
 - [ ] Tester l'ajout d'un nouveau _Contact_ de type _Diffuseur_ et _Autre_
 - [ ] Tester la modification d'un _Contact_ de type _Diffuseur_ et _Autre_
-- [ ] Tester l'ajout d'un nouveau _Contact_ de type _Artiste_
-- [ ] Tester la modification d'un _Contact_ de type _Artiste_
+- [ ] Tester l'ajout d'un nouveau _Contact_ de type _Artiste-Auteur_
+- [ ] Tester la modification d'un _Contact_ de type _Artiste-Auteur_
 - [ ] Tester l'ajout d'un nouveau _Projet_
 - [ ] Tester l'ajout d'un nouveau _Devis_
 - [ ] Tester le changement de statut d'un _Devis_
