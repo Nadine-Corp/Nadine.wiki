@@ -1,5 +1,5 @@
 # Bienvenue sur le Wiki du _NadineCrew_
-Bienvenue sur le Wiki de _Nadine_, le premier logiciel open source de France* pour la comptabilité pour les Artistes-auteurs de la [Maison des Artistes](https://www.lamaisondesartistes.fr/site/) (* à notre connaissance). Rédigé avec soin par les équipes du _NadineLab©_ et du service Digital de [NadineCorp.©](https://nadinecorp.net/), ce wiki a pour but de simplifier le travail de tous les membres du _NadineCrew_.
+Bienvenue sur le Wiki de _Nadine_, le premier logiciel de comptabilité open source de France* conçu pour les Artistes-auteurs de la [Maison des Artistes](https://www.lamaisondesartistes.fr/site/) (* à notre connaissance). Rédigé avec soin par les équipes du _NadineLab©_ et du service Digital de [NadineCorp.©](https://nadinecorp.net/), ce wiki a pour but de simplifier le travail de tous les membres du _NadineCrew_.
 
 # Qu'est-ce qu'exactement que le _NadineCrew_ ?
 
