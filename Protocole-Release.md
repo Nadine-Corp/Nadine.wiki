@@ -10,7 +10,7 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Supprimer la base de données
 - [ ] Tester le TurboTuto™ 2.0
 - [ ] Créer un profil
-- [ ] Tester les messages d'erreurs des pages _Projets_, _Contacts_, _Suivi_ et _Bilan_
+- [ ] Tester les messages d'erreurs des pages _Projets_, _Contacts_ et _Bilan_
 - [ ] Tester l'ouverture et la fermeture des modales _Ajouter un projet_ et _Ajouter un contact_
 - [ ] Tester l'ouverture et la fermeture du _Menu principal_ et du sous-menu _Plus_
 - [ ] Ouvrez la modale __Ajouter un Projet_ et vérifier les messages d'erreur
