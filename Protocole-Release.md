@@ -44,6 +44,12 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Vérifier la date du _./assets/csv/journal.csv_
 - [ ] Vérifier l'orthographe du message du _./assets/csv/journal.csv_
 
+# Phase 003 — Réinitialiser
+- [ ] Modifier la valeur de la variable _$servername_ du fichier _./core/config.php_ par _'localhost'_
+- [ ] Modifier la valeur de la variable _$username_ du fichier _./core/config.php_ par _'root'_
+- [ ] Modifier la valeur de la variable _$password_ du fichier _./core/config.php_ par _''_
+- [ ] Modifier la valeur de la variable _$dbname_ du fichier _./core/config.php_ par _'nadine'_
+
 # Phase 004 — Publier
 - [ ] Merger _Nalpha_ dans _Main_ en veillant à _Squash and Merge_
 - [ ] Poster le patch Note dans le _NadineClub_
