@@ -1,6 +1,6 @@
 À tous les membre du _NadineCrew_ : veillez prendre quelques instant pour suivre contentieusement ce _Protocole Release_ conçu par le _NadineLab©_ avant de mettre en ligne une nouvelle version de _Nadine_.
 
-![Visuel__RTT](https://github.com/Nadine-Corp/Nadine/assets/74113050/72b43aa0-dffd-4835-aa86-d4b46eae6a2f)
+![Visuel__RTT](https://github.com/Nadine-Corp/Nadine/assets/74113050/39cbaa39-987a-4e0a-b2e6-43472266dad1)
 
 # Phase 001 — Supprimer
 - [ ] Supprimer les _console.log()_ de _nadine.js_.
