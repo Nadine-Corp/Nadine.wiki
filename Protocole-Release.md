@@ -39,7 +39,7 @@
 - [ ] Tester la suppression d'un _Projet_
 - [ ] Tester la modification du _Profil_
 
-# Phase 003 — Réinitialiser
+# Phase 003 — Recommencer
 - [ ] Valider la _Phase 002 — Tester_ sur Windows + Wamp
 - [ ] Valider la _Phase 002 — Tester_ sur MacOS + Mamp
 
