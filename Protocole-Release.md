@@ -4,7 +4,7 @@ Aux membres du _NadineCrew_ : veillez prendre quelques minutes pour suivre ce _P
 - [ ] Supprimer les _console.log()_ de _nadine.js_.
 - [ ] Supprimer les _console.log()_ des facture.js_.
 - [ ] Désactiver le _MadManagerMode™_ en passant _$MadManagerMode_ en _false_ dans le fichier _./core/fonctions.php_
-- [ ] Supprimer le _nadine__journal.log_
+- [ ] Supprimer les fichiers _nadine__journal.log_
 
 # Phase 002 — Tester
 - [ ] Supprimer la base de données
