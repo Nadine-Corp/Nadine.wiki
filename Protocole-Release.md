@@ -39,17 +39,21 @@
 - [ ] Tester la suppression d'un _Projet_
 - [ ] Tester la modification du _Profil_
 
-# Phase 003 — Laisser une trace
+# Phase 003 — Réinitialiser
+- [ ] Valider la _Phase 002 — Tester_ sur Windows + Wamp
+- [ ] Valider la _Phase 002 — Tester_ sur MacOS + Mamp
+
+# Phase 004 — Laisser une trace
 - [ ] Vérifier le numéro de version du _./assets/csv/journal.csv_
 - [ ] Vérifier la date du _./assets/csv/journal.csv_
 - [ ] Vérifier l'orthographe du message du _./assets/csv/journal.csv_
 
-# Phase 003 — Réinitialiser
+# Phase 005 — Réinitialiser
 - [ ] Modifier la valeur de la variable _$servername_ du fichier _./core/config.php_ par _'localhost'_
 - [ ] Modifier la valeur de la variable _$username_ du fichier _./core/config.php_ par _'root'_
 - [ ] Modifier la valeur de la variable _$password_ du fichier _./core/config.php_ par _''_
 - [ ] Modifier la valeur de la variable _$dbname_ du fichier _./core/config.php_ par _'nadine'_
 
-# Phase 004 — Publier
+# Phase 006 — Publier
 - [ ] Merger _Nalpha_ dans _Main_ en veillant à _Squash and Merge_
 - [ ] Poster le patch Note dans le [NadineClub©](https://discord.com/invite/Fg2m8gvdWR)
